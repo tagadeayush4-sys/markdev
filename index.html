@@ -1,257 +1,266 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fresher Party Registration</title>
+<title>Fest Event Regestration Form</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        body 
+<style>
+* {
+box-sizing: border-box;
+}
 
-          {
-            font-family: "Times New Roman", Times, serif;
-            font-size: 14px;
-            background-color: #EE82EE;
+body {
+font-family: "Times New Roman", Times, serif;
+font-size: 14px;
+background-color: #EE82EE;
 
-             background-image: url("https://github.com/tagadeayush4-sys/markdev/blob/main/image_b15fec06%20(1).jpeg");
+background-image: url("https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTpmZjNhY2NkMTk3ZDRjYzU1OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAyZGZjYmIwMzM2ODowMDA2NjFkZjY1MzdiZmJmEAIYASIKaW1hZ2UvanBlZw==");
 
-            
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            margin: 0;
-            padding: 30px;
-        }
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+margin: 0;
+padding: 30px;
+}
 
-        .container {
-            background: rgba(255, 255, 255, 0.80);
-            width: 400px;
-            max-width: 100%;
-            margin: auto;
-            padding: 25px;
-            border-radius: 15px;
-            border: 5px solid #FFD700;
-            box-shadow: 0px 0px 20px gold;
-        }
+.container {
+background: rgba(255, 255, 255, 0.80);
+width: 400px;
+max-width: 100%;
+margin: auto;
+padding: 25px;
+border-radius: 15px;
+border: 5px solid #FFD700;
+box-shadow: 0px 0px 20px gold;
+}
 
-        h2 {
-            text-align: center;
-            color: darkblue;
-            background-color: lightblue;
-            padding: 12px;
-            border-radius: 10px;
-            border: 3px solid #FFD700;
-            font-size: 14px;
-        }
+h2 {
+text-align: center;
+color: darkblue;
+background-color: lightblue;
+padding: 12px;
+border-radius: 10px;
+border: 3px solid #FFD700;
+font-size: 14px;
+}
 
-        label {
-            font-weight: bold;
-            color: darkblue;
-        }
+label {
+font-weight: bold;
+color: darkblue;
+}
 
-        input, select, textarea, button {
-            font-family: "Times New Roman", Times, serif;
-            font-size: 14px;
-        }
+input, select, textarea, button {
+font-family: "Times New Roman", Times, serif;
+font-size: 14px;
+}
 
-        input, select, textarea {
-            width: 100%;
-            padding: 10px;
-            margin-top: 8px;
-            margin-bottom: 15px;
-            border: 2px solid #FFD700;
-            border-radius: 6px;
-            background-color: #FFD700;
-            color: darkblue;
-        }
+input, select, textarea {
+width: 100%;
+padding: 10px;
+margin-top: 8px;
+margin-bottom: 15px;
+border: 2px solid #FFD700;
+border-radius: 6px;
+background-color: #FFD700;
+color: darkblue;
+}
 
-        input:focus, select:focus, textarea:focus {
-            background-color: #FFD700;
-            border: 2px solid orange;
-            outline: none;
-        }
+input:focus, select:focus, textarea:focus {
+background-color: #FFD700;
+border: 2px solid orange;
+outline: none;
+}
 
-        .gender {
-            width: auto;
-            accent-color: #FFD700;
-        }
+.gender {
+width: auto;
+accent-color: #FFD700;
+}
 
-        fieldset {
-            border: 2px solid #D4AF37;
-            border-radius: 8px;
-        }
+fieldset {
+border: 2px solid #D4AF37;
+border-radius: 8px;
+}
 
-        button {
-            width: 100%;
-            padding: 12px;
-            background: linear-gradient(to right, blue, purple);
-            color: white;
-            border: 3px solid #FFD700;
-            border-radius: 8px;
-            cursor: pointer;
-        }
+button {
+width: 100%;
+padding: 12px;
+background: linear-gradient(to right, blue, purple);
+color: white;
+border: 3px solid #FFD700;
+border-radius: 8px;
+cursor: pointer;
+}
 
-        button:hover {
-            background: linear-gradient(to right, green, darkgreen);
-        }
+button:hover {
+background: linear-gradient(to right, green, darkgreen);
+}
 
-        .reset {
-            margin-top: 10px;
-            background: linear-gradient(to right, red, darkred);
-        }
+.reset {
+margin-top: 10px;
+background: linear-gradient(to right, red, darkred);
+}
 
-        .reset:hover {
-            background: darkorange;
-        }
+.reset:hover {
+background: darkorange;
+}
 
-        /* Personalized registration message */
-        #result {
-            margin-top: 18px;
-            padding: 12px;
-            color: darkblue;
-            background-color: lightblue;
-            border: 2px solid #FFD700;
-            border-radius: 8px;
-            font-weight: bold;
-            text-align: center;
-        }
 
-        /* Responsive design */
-        @media screen and (max-width: 600px) {
-            body {
-                padding: 10px;
-                background-attachment: scroll;
-            }
 
-            .container {
-                width: 100%;
-                padding: 15px;
-            }
-        }
-    </style>
+@media screen and (max-width: 600px) {
+
+body {
+padding: 10px;
+background-attachment: scroll;
+}
+
+.container {
+width: 100%;
+padding: 15px;
+}
+
+}
+
+</style>
 </head>
 
-<body>   
-     <marquee behavior="scroll" direction="left" scrollamount="6" onmouseover="this.stop();" onmouseout="this.start();">
+<body>
+   <marquee behavior="scroll" direction="left" scrollamount="6" onmouseover="this.stop();" onmouseout="this.start();">
               🎉 Welcome Freshers! Registrations are now OPEN — Fill out the form below to secure your spot! 🎉
               </marquee>
 
-    <div class="container">
-        <h2>Fresher Party Registration</h2>
 
-        <form id="registrationForm">
-            <label for="name">Full Name:</label>
-            <input type="text" id="name" name="name"
-                   placeholder="Enter your name" required>
+<div class="container">
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email"
-                   placeholder="Enter your email" required>
+<h2> Collage Fest Event Registration</h2>
 
-            <label for="mobile">Mobile Number:</label>
-            <input type="tel" id="mobile" name="mobile"
-                   placeholder="Enter mobile number" required>
+<form id="registrationForm">
 
-            <label for="studentId">Student ID:</label>
-            <input type="text" id="studentId" name="studentId"
-                   placeholder="Enter your Student ID" required>
+<label>Full Name:</label>
+<input type="text" id="name" placeholder="Enter your name" required>
 
-            <legend>Gender:</legend>
-            <br>
-            <input class="gender" type="radio"
-                   name="gender" value="Male" required> Male
+<label>Email:</label>
+<input type="email" id="email" placeholder="Enter your email" required>
 
-            <input class="gender" type="radio"
-                   name="gender" value="Female"> Female
+<label>Mobile Number:</label>
+<input type="tel" id="mobile" placeholder="Enter mobile number" required>
 
-            <br><br>
+<label>Student ID:</label>
+<input type="text" id="studentId" placeholder="Enter your Student ID" required>
 
-            <fieldset>
-                <legend>Activities you want to participate in:</legend>
+<label>Gender:</label>
+<br>
 
-                <label>
-                    <input type="checkbox" name="activities" value="DANCE"> DANCE
-                </label>
-                <br><br>
+<input class="gender" type="radio" name="gender" value="Male" required> Male
 
-                <label>
-                    <input type="checkbox" name="activities" value="DRAMA"> DRAMA
-                </label>
-                <br><br>
+<input class="gender" type="radio" name="gender" value="Female"> Female
 
-                <label>
-                    <input type="checkbox" name="activities" value="SINGING"> SINGING
-                </label>
-                <br><br>
+<br><br>
 
-                <label>
-                    <input type="checkbox" name="activities" value="SPEECH"> SPEECH
-                </label>
-                <br><br>
-            </fieldset>
+<fieldset>
 
-            <br>
+<legend>Activities you want to participate in:</legend>
 
-            <label for="branch">BRANCH:</label>
-            <select id="branch" name="branch" required>
-                <option value="">Select Branch</option>
-                <option>CSE</option>
-                <option>IT</option>
-                <option>ENTC</option>
-                <option>MECHANICAL</option>
-                <option>ELECTRICAL</option>
-            </select>
+<label>
+<input type="checkbox" name="activities" value="DANCE"> DANCE
+</label>
 
-            <label for="address">Address:</label>
-            <textarea id="address" name="address" rows="3"
-                      placeholder="Enter your address"></textarea>
+<br><br>
 
-            <button type="submit">Register Now</button>
-            <button type="reset" class="reset">Reset</button>
-        </form>
+<label>
+<input type="checkbox" name="activities" value="DRAMA"> DRAMA
+</label>
 
-        <!-- Personalized message appears here after submission -->
-        <p id="result" role="status" aria-live="polite"></p>
-    </div>
+<br><br>
 
-    <script>
-        // JavaScript for responsive form
-        function makeResponsive() {
-            let screenWidth = window.innerWidth;
-            let container = document.querySelector(".container");
+<label>
+<input type="checkbox" name="activities" value="SINGING"> SINGING
+</label>
 
-            if (screenWidth <= 600) {
-                container.style.width = "100%";
-            } else {
-                container.style.width = "400px";
-            }
-        }
+<br><br>
 
-        window.onload = makeResponsive;
-        window.onresize = makeResponsive;
+<label>
+<input type="checkbox" name="activities" value="SPEECH"> SPEECH
+</label>
 
-        // Personalized registration message (based on the event-handling example)
-        document.getElementById("registrationForm")
-            .addEventListener("submit", function(event) {
-                // Prevent page reload
-                event.preventDefault();
+<br><br>
 
-                // Selecting the name and email entered in the form
-                let name = document.getElementById("name").value;
-                let email = document.getElementById("email").value;
+</fieldset>
 
-                // Displaying the personalized form-submission message
-                document.getElementById("result").textContent =
-                    "Welcome " + name + "! Your email is " + email;
+<br>
 
-                // Clear the form after displaying the message
-                this.reset();
-            });
-    </script>
+<label>BRANCH:</label>
+
+<select id="branch" required>
+<option value="">Select Branch</option>
+<option>CSE</option>
+<option>IT</option>
+<option>ENTC</option>
+<option>MECHANICAL</option>
+<option>ELECTRICAL</option>
+</select>
+
+<label>Address:</label>
+
+<textarea id="address" rows="3" placeholder="Enter your address"></textarea>
+
+<button type="submit">Register Now</button>
+
+<button type="reset" class="reset">Reset</button>
+
+</form>
+
+<div id="result" style="display:none; margin-top:15px; padding:12px; background:#f0f8ff; border:2px solid #FFD700; border-radius:8px; color:darkblue;"></div>
+
+</div>
+
+<script>
+
+document.getElementById("registrationForm")
+.addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let mobile = document.getElementById("mobile").value;
+let studentId = document.getElementById("studentId").value;
+let gender = document.querySelector('input[name="gender"]:checked').value;
+let activities = Array.from(document.querySelectorAll('input[name="activities"]:checked')).map(cb => cb.value).join(", ") || "None";
+let branch = document.getElementById("branch").value;
+let address = document.getElementById("address").value || "Not provided";
+
+let result = document.getElementById("result");
+
+result.style.display = "block";
+
+result.innerHTML = `
+<h3>Congratulations! Registration Successful!</h3>
+<p><b>Name:</b> ${name}</p>
+<p><b>Email:</b> ${email}</p>
+<p><b>Mobile:</b> ${mobile}</p>
+<p><b>Student ID:</b> ${studentId}</p>
+<p><b>Gender:</b> ${gender}</p>
+<p><b>Activities:</b> ${activities}</p>
+<p><b>Branch:</b> ${branch}</p>
+<p><b>Address:</b> ${address}</p>
+`;
+
+this.reset();
+});
+</script>
+
 </body>
 </html>
+        
+
+       
+
+      
+        
+          
+           
+               
+               
+   
